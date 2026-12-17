@@ -1,0 +1,22 @@
+© 2026 Eli Steele. The Dungeon Lurks. All Rights Reserved
+
+This Licence states the Terms and Conditions for the usage of my Game - The Dungeon Lurks:
+Code and Gameplay:
+- Permission is granted to create videos/streams/posts of GAMEPLAY (excluding unreleased versions, unless otherwise stated) of the original game created by Eli Steele (Whether that be Monetary or Not)
+- Re-using / modifying / copying the code for your own personal public project - monetary or otherwise - is strictly prohibited
+- Reviewing / discussing the game publicly is completely fine
+- Re-uploading / re-distributing the game The Dungeon Lurks (regardless of price, form, or publicity) without prior written permission by the creator Eli Steele is strictly forbidden
+- Re-skins / mods not using the integrated mod system / re-hashings of the game The Dungeon Lurks is not permitted
+- Illegal or disallowed usage of the game may infringe copyright and may result in legal action
+
+Assets and Material:
+- All assets used in this game are attributed to The Dungeon Lurks &/or the creator Eli Steele, and are not to be used for your own use
+- Prior Written Permission by Eli Steele is required in order to use the game's Audio and Image assets seperate from gameplay of The Dungeon Lurks
+
+Modding:
+- Creating mods compatible with the integrated mod system (does not have to be made with it, although advised) is allowed, and in fact, encouraged
+- Creating mods that modify the game in unintended ways (incompatible with integrated system) is strictly forbidden
+- It is forbidden to sell mods for any monetary or trade value
+
+Other Rules:
+- Each release/update is governed by its corresponding license (the one bundled in its release)
